@@ -1,0 +1,8 @@
+services:
+
+  hello-world-app:
+    build: .
+    container_name: hello-world-container
+    ports:
+      - "8081:8081"
+    restart: always
